@@ -1,40 +1,18 @@
-# exam_invigilator
-This is a web-app created using Python. Technologies used in this project are 
-1. Python
-3. HTML,CSS &Bootstrap
-4. JavaScript
-- This is a real time working project where invigilation duties timetable is generated automatically by providing exams and invigilators details.
+Exam Invigilator: Automated Timetable Generator
+This is a real-time web application built with Python that automates the generation and distribution of invigilation timetables. The system simplifies the complex task of scheduling invigilation duties by automatically assigning faculty members to exams based on provided details. It also facilitates communication and allows faculty to manage their duty-related requests.
 
- Invigilation duties timetable is sent as mail to the respective assigned faculty.
-faculty can view their specific duties, can create or view faculty requests.
+Features
+Automated Timetable Generation: The app automatically creates a detailed invigilation duty timetable based on the exams and invigilators provided.
 
+Email Notifications: The generated timetable is automatically sent to the respective faculty members via email, ensuring they are promptly informed of their assignments.
 
-**SCREENSHOTS**
+Personalized Faculty Portal: Faculty members can log in to view their specific duties, making it easy to track their schedule.
 
-![image](https://user-images.githubusercontent.com/58907293/113864546-a4426480-97c8-11eb-8ab9-a98af8590608.png)
+Faculty Requests: The system includes a feature for faculty to create and view requests related to their invigilation duties, streamlining communication and problem-solving.
 
-![image](https://user-images.githubusercontent.com/58907293/113864678-cf2cb880-97c8-11eb-9d26-08978ccbb3a3.png)
+Technologies Used
+Python: The core of the application's logic, handling the timetable generation and data processing.
 
-![image](https://user-images.githubusercontent.com/58907293/113864870-0c914600-97c9-11eb-838b-4eab296e9fce.png)
+HTML, CSS, & Bootstrap: Used for structuring and styling the front-end, providing a clean and responsive user interface.
 
-![image](https://user-images.githubusercontent.com/58907293/113864905-174bdb00-97c9-11eb-893a-97051e3ed941.png)
-
-![image](https://user-images.githubusercontent.com/58907293/113864932-203cac80-97c9-11eb-8ec3-e7e0323a5dc4.png)
-
-![image](https://user-images.githubusercontent.com/58907293/113864983-3185b900-97c9-11eb-85be-8088f105eb53.png)
-
-![image](https://user-images.githubusercontent.com/58907293/113865009-38143080-97c9-11eb-9280-6e57e4295224.png)
-
-![image](https://user-images.githubusercontent.com/58907293/113865051-47937980-97c9-11eb-8729-8e09f01a5873.png)
-
-![image](https://user-images.githubusercontent.com/58907293/113865077-50844b00-97c9-11eb-858c-88e65ea5e457.png)
-
-![image](https://user-images.githubusercontent.com/58907293/113865137-609c2a80-97c9-11eb-92f3-9d28a91a59eb.png)
-
-![image](https://user-images.githubusercontent.com/58907293/113865163-698cfc00-97c9-11eb-93fa-20226180826e.png)
-
-![image](https://user-images.githubusercontent.com/58907293/113865207-74e02780-97c9-11eb-85f6-aeb9700d2f69.png)
-
-![image](https://user-images.githubusercontent.com/58907293/113865237-7e698f80-97c9-11eb-9350-aa697beea229.png)
-
-![image](https://user-images.githubusercontent.com/58907293/113865285-8a555180-97c9-11eb-814e-a3eb310fa065.png)
+JavaScript: Provides dynamic and interactive elements on the web pages, enhancing the user experience.
